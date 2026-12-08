@@ -212,6 +212,7 @@ if(canvas&&hero&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
 }
 </script>
 
+<script>
 /* Load-order-safe motion boot: the libraries above are deferred, so initialise only after they are ready. */
 window.addEventListener('load',()=>{
  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -233,4 +234,5 @@ window.addEventListener('load',()=>{
  }
 });
 
+</script>
 </body></html>
