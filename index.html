@@ -5,7 +5,7 @@
 <meta name="theme-color" content="#f8f0eb"><meta name="description" content="A celebration of Suman Joshi and Juli. A wedding invitation made with love.">
 <title>Suman & Juli | Wedding Invitation</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,600;6..96,700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--paper:#fbf6f1;--paper2:#f5e8e4;--ink:#352321;--muted:#79635d;--wine:#783b43;--wine2:#9a5c62;--gold:#b58b57;--line:rgba(120,59,67,.18);--serif:"Cormorant Garamond",Georgia,serif;--sans:"DM Sans",sans-serif;--ease:cubic-bezier(.23,1,.32,1);--radius:18px}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);overflow-x:hidden}button,a{font:inherit}a{color:inherit;text-decoration:none}button{cursor:pointer}.wrap{width:min(1120px,calc(100% - 44px));margin:auto}.eyebrow{font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--wine2);font-weight:700}.serif{font-family:var(--serif);font-weight:500}.section{padding:112px 0;position:relative}.section-head{text-align:center;max-width:620px;margin:0 auto 52px}.section-head h2{font:500 clamp(42px,6vw,70px)/.98 var(--serif);margin:14px 0;color:var(--wine)}.section-head p{font-size:13px;line-height:1.8;color:var(--muted);max-width:430px;margin:18px auto 0}.ornament{display:flex;align-items:center;gap:12px;justify-content:center;color:var(--gold);font-size:17px}.ornament:before,.ornament:after{content:"";width:48px;height:1px;background:var(--gold);opacity:.65}
@@ -23,6 +23,26 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
 
 .intro-cover{position:fixed;inset:0;z-index:20;display:grid;place-items:center;background:linear-gradient(145deg,rgba(62,29,34,.96),rgba(111,52,62,.97)),url('https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=1600&q=80') center/cover;color:#fff8f2;transition:opacity .8s var(--ease),visibility .8s;overflow:hidden}.intro-cover:before,.intro-cover:after{content:"";position:absolute;inset:18px;border:1px solid rgba(229,196,155,.58);pointer-events:none}.intro-cover:after{inset:27px;border-color:rgba(229,196,155,.22)}.intro-inner{position:relative;text-align:center;padding:38px 22px;max-width:560px}.intro-emblem{font:italic 30px var(--serif);color:#e5c49b}.intro-title{font:500 clamp(58px,11vw,94px)/.82 var(--serif);margin:25px 0;color:#fff8f2}.intro-title span{display:block;font-size:.42em;line-height:1.6;color:#e5c49b}.intro-sub{font:italic 19px var(--serif);color:rgba(255,248,242,.82);margin:25px 0 34px}.open-invite{border:1px solid #e5c49b;background:transparent;color:#fff8f2;padding:15px 26px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;transition:background .2s,color .2s,transform .2s}.open-invite:hover{background:#e5c49b;color:#4d2930}.open-invite:active{transform:scale(.97)}.intro-cover.closed{opacity:0;visibility:hidden;pointer-events:none}
+
+/* Invitation-specific depth and editorial craft */
+:root{--rose-shadow:#4d252c;--gold-light:#e7cda8;--serif:"Bodoni Moda","Cormorant Garamond",Georgia,serif}
+.hero h1,.intro-title{font-weight:600;letter-spacing:-.045em;text-shadow:0 1px 0 #f7e8d9,0 2px 0 #d5b8a0,0 3px 0 #b88f78,0 4px 0 #956b5d,0 7px 16px rgba(57,27,31,.22)}
+.hero h1 span,.intro-title span{text-shadow:0 1px 0 #f2d9b6,0 2px 0 #c9a77d,0 4px 0 #8c674c,0 7px 14px rgba(57,27,31,.24)}
+.hero-content{position:relative;filter:drop-shadow(0 10px 24px rgba(80,45,43,.08))}
+.hero-content:before{content:"";position:absolute;inset:2px 8%;border:1px solid rgba(181,139,87,.28);border-radius:48%;pointer-events:none;transform:scaleY(1.15)}
+.intro-cover{background:radial-gradient(ellipse at 50% 35%,rgba(151,91,98,.52),transparent 58%),linear-gradient(145deg,rgba(48,24,30,.97),rgba(104,47,57,.98)),url('https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=1600&q=80') center/cover}
+.intro-cover:before{inset:16px;border:1px solid rgba(231,205,168,.72);outline:1px solid rgba(231,205,168,.25);outline-offset:8px}
+.intro-inner:before,.intro-inner:after{content:"✦";position:absolute;color:rgba(231,205,168,.75);font-size:20px;top:50%;transform:translateY(-50%)}
+.intro-inner:before{left:-12px}.intro-inner:after{right:-12px}
+.hero-cta,.open-invite{box-shadow:0 5px 0 rgba(80,42,45,.12),0 12px 24px rgba(80,42,45,.1);transition:transform 180ms var(--ease),box-shadow 180ms var(--ease),background 180ms,color 180ms}
+.hero-cta:active,.open-invite:active{transform:translateY(2px);box-shadow:0 2px 0 rgba(80,42,45,.1)}
+.event{box-shadow:0 14px 35px rgba(66,37,37,.1);transition:transform 350ms var(--ease),box-shadow 350ms var(--ease)}
+@media(hover:hover) and (pointer:fine){.event:hover{transform:translateY(-6px);box-shadow:0 22px 42px rgba(66,37,37,.16)}.event:nth-child(2):hover,.event:nth-child(5):hover{transform:translateY(20px)}}
+.event:after{background:linear-gradient(180deg,rgba(35,18,20,.02) 10%,rgba(35,18,20,.12) 38%,rgba(35,18,20,.82) 100%)}
+.event-copy h3{text-shadow:0 2px 14px rgba(0,0,0,.28)}
+.gallery-track img{box-shadow:0 16px 35px rgba(74,43,42,.13);border:5px solid rgba(255,255,255,.68)}
+.section-head h2,.story-copy h2,.date-panel h2{text-wrap:balance}
+@media(prefers-reduced-motion:reduce){.event,.hero-cta,.open-invite{transition:none}}
 </style>
 </head>
 <body>\n<div class="intro-cover" id="introCover"><div class="intro-inner"><div class="intro-emblem">❧</div><div class="eyebrow" style="color:#e5c49b">A wedding invitation</div><h1 class="intro-title">Suman<span>&</span>Juli</h1><div class="intro-sub">A beautiful beginning awaits</div><button class="open-invite" id="openInvite" type="button">Open invitation&nbsp; ↗</button></div></div>
@@ -60,11 +80,11 @@
 </main>
 <footer class="footer"><div class="names">Suman & Juli</div><p>Made with love, shared with blessings</p><div class="ornament">❧</div></footer>
 <nav class="nav" aria-label="Page navigation"><a href="#home">Home</a><a href="#story">Our story</a><a href="#functions">Functions</a><a href="#gallery">Gallery</a><a href="#location">Location</a></nav>
-<button class="music" type="button" aria-label="Wedding music coming soon" aria-pressed="false" title="Music will be added later">♫</button>
+<button class="music" type="button" aria-label="Wedding music coming soon" aria-pressed="false" title="Background music will be connected with the supplied track">♫</button>
 <script>
 (()=>{const cover=document.getElementById('introCover');const open=document.getElementById('openInvite');open.addEventListener('click',()=>{cover.classList.add('closed');document.getElementById('home').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});});const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;if(!reduced)document.body.classList.add('motion-ready');const revealEls=document.querySelectorAll('.reveal');if('IntersectionObserver'in window&&!reduced){const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{threshold:.12});revealEls.forEach(el=>io.observe(el))}else revealEls.forEach(el=>el.classList.add('visible'));
 if(!reduced){const hero=document.querySelector('.hero');for(let i=0;i<18;i++){const p=document.createElement('i');p.className='floating-petal';p.style.left=Math.random()*100+'%';p.style.animationDuration=(11+Math.random()*13)+'s';p.style.animationDelay=(-Math.random()*18)+'s';p.style.opacity=(.25+Math.random()*.45).toFixed(2);p.style.transform='scale('+(0.55+Math.random()*.8)+')';hero.appendChild(p)}}
-document.querySelector('.music').addEventListener('click',()=>{const b=document.querySelector('.music');b.setAttribute('aria-pressed','false');b.title='Music will be added once a song is provided';b.setAttribute('aria-label','Music will be added once a song is provided')});
+document.querySelector('.music').addEventListener('click',()=>{const b=document.querySelector('.music');b.setAttribute('aria-pressed','false');b.title='The supplied wedding track is being prepared for the website';b.setAttribute('aria-label','The supplied wedding track is being prepared for the website')});
 })();
 </script>
 </body></html>
