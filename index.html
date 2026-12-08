@@ -199,4 +199,26 @@ if(canvas&&hero&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
  document.addEventListener('visibilitychange',()=>{if(document.hidden&&raf){cancelAnimationFrame(raf);raf=0}else if(!document.hidden&&active&&!raf)raf=requestAnimationFrame(render)});
 }
 </script>
+
+/* Load-order-safe motion boot: the libraries above are deferred, so initialise only after they are ready. */
+window.addEventListener('load',()=>{
+ const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ if(reduce)return;
+ if(window.Lenis){
+  try{
+   const smooth=new Lenis({duration:1.05,easing:t=>Math.min(1,1.001-Math.pow(2,-10*t)),smoothWheel:true,syncTouch:false});
+   if(window.gsap&&window.ScrollTrigger){smooth.on('scroll',ScrollTrigger.update);gsap.ticker.add(t=>smooth.raf(t*1000));gsap.ticker.lagSmoothing(0)}
+   document.querySelectorAll('.nav a').forEach(a=>a.addEventListener('click',e=>{const target=document.querySelector(a.getAttribute('href'));if(target&&window.Lenis){e.preventDefault();smooth.scrollTo(target,{offset:-8})}}));
+  }catch(e){/* native scroll remains available */}
+ }
+ if(window.gsap&&window.ScrollTrigger){
+  gsap.registerPlugin(ScrollTrigger);
+  gsap.fromTo('.hero-content',{y:42,opacity:0,scale:.965},{y:0,opacity:1,scale:1,duration:1.35,delay:.12,ease:'power3.out',clearProps:'filter'});
+  gsap.to('.hero-content',{y:-72,scale:.97,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:.8}});
+  gsap.to('.top-mark',{y:-28,opacity:0,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'45% top',scrub:.7}});
+  gsap.utils.toArray('.event').forEach((card,i)=>gsap.fromTo(card,{y:54,opacity:0,rotateY:i%2?4:-4,transformPerspective:1000},{y:0,opacity:1,rotateY:0,duration:1,ease:'power3.out',scrollTrigger:{trigger:card,start:'top 90%',once:true}}));
+  gsap.utils.toArray('.story-photo,.date-panel,.gallery-track,.location-card,.blessing-card').forEach(el=>gsap.fromTo(el,{y:34,opacity:0},{y:0,opacity:1,duration:.9,ease:'power2.out',scrollTrigger:{trigger:el,start:'top 88%',once:true}}));
+ }
+});
+
 </body></html>
