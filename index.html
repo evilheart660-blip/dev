@@ -49,42 +49,75 @@
 .gallery-track img{box-shadow:0 16px 35px rgba(74,43,42,.13);border:5px solid rgba(255,255,255,.68)}
 .section-head h2,.story-copy h2,.date-panel h2{text-wrap:balance}
 @media(prefers-reduced-motion:reduce){.event,.hero-cta,.open-invite{transition:none}}
+
+:root{--paper:#fcf8f4;--paper2:#f4e7e1;--ink:#392725;--muted:#806a63;--wine:#713943;--wine2:#9b6870;--gold:#b58b57}
+body{background-image:radial-gradient(ellipse at 8% 18%,rgba(207,165,148,.12),transparent 30%),radial-gradient(ellipse at 92% 62%,rgba(181,139,87,.08),transparent 27%)}
+.hero{min-height:min(900px,100svh)}.hero:after{background:radial-gradient(ellipse at center,rgba(252,248,244,.91) 0%,rgba(252,248,244,.75) 43%,rgba(252,248,244,.16) 100%)}
+.hero-kicker{letter-spacing:.32em}.hero h1{font-size:clamp(64px,11.5vw,112px);line-height:.84}.hero-copy{font-size:clamp(20px,2.5vw,26px)}
+.ganesh{display:flex;align-items:center;justify-content:center;gap:12px}.ganesh span{font-size:17px;opacity:.7}
+.hero-content:before{inset:-12px 5%;border-radius:50%;border-color:rgba(181,139,87,.2)}
+.invite-strip{display:flex;justify-content:center;align-items:center;gap:12px;padding:23px 18px;font-size:22px;box-shadow:0 9px 28px rgba(69,34,39,.12)}
+.section{padding-top:126px;padding-bottom:126px}.section-head{margin-bottom:58px}.section-head h2{letter-spacing:-.035em}
+.story-grid{gap:clamp(40px,7vw,100px)}.story-photo{box-shadow:18px 20px 0 rgba(181,139,87,.12),0 28px 60px rgba(73,39,40,.12)}
+.story-photo:before{content:"";position:absolute;z-index:1;inset:0;background:linear-gradient(155deg,rgba(255,255,255,.2),transparent 34%,rgba(75,35,41,.1));pointer-events:none}
+.date-section{background:linear-gradient(135deg,#f0dfd9,#f7ebe5 52%,#eddbd5)}
+.date-panel{position:relative;box-shadow:0 24px 60px rgba(80,45,43,.08);padding:76px 34px;background:rgba(255,251,247,.62)}
+.date-panel:before,.date-panel:after{content:"❧";position:absolute;color:rgba(181,139,87,.36);font:42px var(--serif);top:18px}
+.date-panel:before{left:22px;transform:rotate(-35deg)}.date-panel:after{right:22px;transform:scaleX(-1) rotate(-35deg)}
+.events{background:linear-gradient(180deg,#fcf8f4,#f8f0eb)}.event-grid{gap:22px}.event{border-radius:2px;isolation:isolate}
+.event:before{content:"";position:absolute;z-index:1;inset:10px;border:1px solid rgba(255,255,255,.58);pointer-events:none}
+.event-copy{left:30px;right:26px;bottom:32px}.event-copy h3{font-size:clamp(32px,4vw,46px);letter-spacing:-.025em}
+.gallery{background:linear-gradient(140deg,#f2e5df,#f8efea)}.gallery-track{gap:24px;padding:10px 4px 26px}
+.gallery-track img{width:min(31vw,330px);height:440px;border:7px solid rgba(255,252,248,.82);border-radius:190px 190px 5px 5px}
+.location{background:radial-gradient(ellipse at 50% 0%,#f9eee8,#f0e1dc 70%)}
+.location-card{position:relative;padding:42px 24px;background:rgba(255,251,247,.28)}
+.location-card:before{content:"✧";position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:#f4e7e1;padding:0 15px;color:var(--gold);font-size:20px}
+.footer{padding:88px 20px 112px;background:linear-gradient(180deg,#fcf8f4,#f3e6e0)}
+.footer .names{font-size:52px;text-shadow:0 1px 0 #f5e5d8,0 2px 0 #c6a58e,0 4px 10px rgba(57,27,31,.14)}.footer .names span{color:var(--gold);font-size:.7em}
+.nav{left:50%;right:auto;bottom:18px;transform:translateX(-50%);width:min(600px,calc(100% - 32px));border:1px solid rgba(181,139,87,.3);border-radius:999px;box-shadow:0 10px 34px rgba(61,34,35,.13);padding:15px 24px calc(15px + env(safe-area-inset-bottom));gap:0;justify-content:space-around}
+.nav a{font-size:9px;letter-spacing:.13em;font-weight:700}
+.music{bottom:90px;right:max(20px,calc((100vw - 1120px)/2));border:1px solid rgba(181,139,87,.5);box-shadow:0 8px 28px rgba(61,34,35,.16)}
+@media(max-width:760px){.section{padding:88px 0}.hero{min-height:94svh}.hero h1{font-size:clamp(68px,18vw,100px)}.invite-strip{font-size:18px;line-height:1.5}.story-photo{box-shadow:10px 12px 0 rgba(181,139,87,.12),0 20px 40px rgba(73,39,40,.1)}.date-panel{padding:58px 20px}.event-grid{gap:14px}.event:before{inset:7px}.event-copy{left:20px;right:16px;bottom:23px}.gallery-track img{width:76vw;height:390px}.nav{bottom:10px;padding:13px 12px calc(13px + env(safe-area-inset-bottom))}.nav a{font-size:8px;letter-spacing:.08em}.music{bottom:75px;right:14px}}
+@media(max-width:480px){.section{padding:76px 0}.section-head{margin-bottom:38px}.story-photo{height:390px}.event-grid{grid-template-columns:1fr}.event:nth-child(n){min-height:360px!important;margin-top:0!important}.gallery-track img{width:82vw;height:360px}.nav{width:calc(100% - 22px);gap:4px}.nav a{font-size:7px;letter-spacing:.04em}.music{width:44px;height:44px}}
+@media(hover:hover) and (pointer:fine){.gallery-track img{transition:transform .55s var(--ease)}.gallery-track img:hover{transform:translateY(-7px) rotate(-1deg)}}
+
 </style>
 </head>
-<body>\n<div class="intro-cover" id="introCover"><div class="intro-inner"><div class="intro-emblem">❧</div><div class="eyebrow" style="color:#e5c49b">A wedding invitation</div><h1 class="intro-title">Suman<span>&</span>Juli</h1><div class="intro-sub">A beautiful beginning awaits</div><button class="open-invite" id="openInvite" type="button">Open invitation&nbsp; ↗</button></div></div>
+<body>
+<div class="intro-cover" id="introCover"><div class="intro-inner"><div class="intro-emblem">❧</div><div class="eyebrow" style="color:#e5c49b">A wedding invitation</div><h1 class="intro-title">Suman<span>&</span>Juli</h1><div class="intro-sub">A beautiful beginning awaits</div><button class="open-invite" id="openInvite" type="button">Open invitation&nbsp; ↗</button></div></div>
 <header class="hero" id="home">
 <div class="top-mark">A celebration of love</div>
 <div class="hero-content">
-<div class="ganesh" aria-hidden="true">ॐ</div>
+<div class="ganesh" aria-hidden="true">ॐ <span>✧</span></div>
 <div class="hero-kicker">Together with their families</div>
 <h1>Suman<span>&</span>Juli</h1>
 <div class="ornament">❧</div>
-<p class="hero-copy">Two hearts, one beautiful beginning</p>
+<p class="hero-copy">Two families. One beautiful beginning.</p>
 <div class="hero-rule"></div>
-<div class="hero-date">Wedding celebration · Date to be announced</div>
+<div class="hero-date">Wedding celebration · Details coming soon</div>
 <a class="hero-cta" href="#invitation">Discover the invitation <span aria-hidden="true">↘</span></a>
 </div>
 </header>
-<div class="invite-strip" id="invitation">With the blessings of our families, we invite you to celebrate love.</div>
+<div class="invite-strip" id="invitation">❧ &nbsp; With the blessings of our families, we invite you to celebrate love. &nbsp; ❧</div>
 <main>
 <section class="section" id="story"><div class="wrap story-grid">
 <div class="story-photo reveal"><img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1100&q=85" alt="A romantic wedding celebration with warm lights" loading="lazy"></div>
-<div class="story-copy reveal"><div class="eyebrow">A new chapter begins</div><h2>Made for<br>each other.</h2><div class="ornament">✧</div><p>A wedding brings two families together in a moment worth holding close. Suman and Juli’s celebration will be shaped by the traditions, warmth and blessings of the people they love.</p><p>The details of each ceremony will be added here as the family confirms them. Until then, this invitation is a place to share the joy of the occasion.</p><div class="family-note">With love and blessings from<br><strong>Suresh Sah & Anjana Devi</strong></div></div>
+<div class="story-copy reveal"><div class="eyebrow">A new chapter begins</div><h2>Two hearts.<br>Two families.</h2><div class="ornament">✧</div><p>A wedding brings two families together in a moment worth holding close. Suman and Juli’s celebration will be shaped by the traditions, warmth and blessings of the people they love.</p><p>The details of each ceremony will be added here as the family confirms them. Until then, this invitation is a place to share the joy of the occasion.</p><div class="family-note">With love and blessings from<br><strong>Suresh Sah & Anjana Devi</strong></div></div>
 </div></section>
 <section class="section date-section" id="date"><div class="wrap"><div class="date-panel reveal"><div class="eyebrow">Save the date</div><h2>A day to remember</h2><div class="ornament">❦</div><div class="date-placeholder">The date will be shared soon</div><p>We are preparing the details. The confirmed date and schedule will appear here once finalised.</p><button class="date-reveal" id="dateReveal" type="button" aria-expanded="false" aria-controls="dateSecret"><span class="tassel" aria-hidden="true">✧</span><span>Unfold a little note</span></button><div class="date-secret" id="dateSecret" hidden>A little patience, a lot of love. The confirmed date and details will be shared here soon.</div><div class="date-caption">Suman Joshi · Juli</div></div></div></section>
-<section class="section events" id="functions"><div class="wrap"><div class="section-head reveal"><div class="eyebrow">The celebration</div><h2>Wedding festivities</h2><div class="ornament">✧</div><p>Every ritual, every smile, every little moment. The full schedule will be shared as soon as the dates are confirmed.</p></div>
+<section class="section events" id="functions"><div class="wrap"><div class="section-head reveal"><div class="eyebrow">Rituals & celebrations</div><h2>Wedding festivities</h2><div class="ornament">✧</div><p>Every ritual, every smile, every little moment. The full schedule will be shared as soon as the dates are confirmed.</p></div>
 <div class="event-grid">
-<article class="event reveal"><img src="https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=800&q=82" alt="Traditional Indian wedding ceremony decor" loading="lazy"><div class="event-copy"><div class="eyebrow">A sacred beginning</div><h3>Mata Pujan</h3><p>Details to be announced</p></div></article>
-<article class="event reveal"><img src="https://images.unsplash.com/photo-1595152772835-219674b2a8a6?auto=format&fit=crop&w=800&q=82" alt="Golden turmeric wedding celebration" loading="lazy"><div class="event-copy"><div class="eyebrow">Sunshine & blessings</div><h3>Haldi</h3><p>Date and time to be announced</p></div></article>
+<article class="event reveal"><img src="https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=800&q=82" alt="Traditional Indian wedding ceremony decor" loading="lazy"><div class="event-copy"><div class="eyebrow">A sacred beginning</div><h3>Mata Pujan</h3><p>Details to follow</p></div></article>
+<article class="event reveal"><img src="https://images.unsplash.com/photo-1595152772835-219674b2a8a6?auto=format&fit=crop&w=800&q=82" alt="Golden turmeric wedding celebration" loading="lazy"><div class="event-copy"><div class="eyebrow">Sunshine & blessings</div><h3>Haldi</h3><p>Details to follow</p></div></article>
 <article class="event reveal"><img src="https://images.unsplash.com/photo-1610173826608-bd1e7f2c7e4c?auto=format&fit=crop&w=800&q=82" alt="Mehendi celebration details" loading="lazy"><div class="event-copy"><div class="eyebrow">Art of celebration</div><h3>Mehendi</h3><p>Date and time to be announced</p></div></article>
 <article class="event reveal"><img src="https://images.unsplash.com/photo-1507504031003-b417219a0fde?auto=format&fit=crop&w=800&q=82" alt="Festive evening celebration lights" loading="lazy"><div class="event-copy"><div class="eyebrow">Music & memories</div><h3>Sangeet</h3><p>Date and time to be announced</p></div></article>
 <article class="event reveal"><img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=800&q=82" alt="Wedding procession celebration" loading="lazy"><div class="event-copy"><div class="eyebrow">The grand arrival</div><h3>Baraat</h3><p>Date and time to be announced</p></div></article>
 <article class="event reveal"><img src="https://images.unsplash.com/photo-1519225421980-888cbba2e8ba?auto=format&fit=crop&w=800&q=82" alt="Beautiful wedding mandap with flowers" loading="lazy"><div class="event-copy"><div class="eyebrow">Forever begins here</div><h3>Pheras</h3><p>Date and time to be announced</p></div></article>
 </div></div></section>
-<section class="section gallery" id="gallery"><div class="wrap"><div class="section-head reveal"><div class="eyebrow">Little moments, forever</div><h2>Love in every detail</h2><div class="ornament">❦</div><p>A collection of colours, flowers and small details that make an Indian wedding feel like home.</p></div><div class="gallery-track reveal" aria-label="Wedding details and inspiration gallery"><img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=800&q=85" alt="Ivory and blush wedding flowers" loading="lazy"><img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=85" alt="Romantic wedding venue" loading="lazy"><img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=800&q=85" alt="Wedding celebration moment" loading="lazy"><img src="https://images.unsplash.com/photo-1519225421980-888cbba2e8ba?auto=format&fit=crop&w=800&q=85" alt="Floral wedding mandap" loading="lazy"></div><div class="gallery-hint">Swipe to explore</div></div></section>
-<section class="section location" id="location"><div class="wrap"><div class="section-head reveal"><div class="eyebrow">Come celebrate with us</div><h2>Where we meet</h2><div class="ornament">✧</div><p>We cannot wait to welcome you. Venue details will be added once they are confirmed.</p></div><div class="location-card reveal"><h3>Celebration venue</h3><p>Venue to be confirmed<br>Address and directions will be added here</p><button disabled aria-disabled="true">Directions coming soon</button></div></div></section>
+<section class="section gallery" id="gallery"><div class="wrap"><div class="section-head reveal"><div class="eyebrow">A little wedding moodboard</div><h2>Love in every detail</h2><div class="ornament">❦</div><p>A collection of colours, flowers and small details that make an Indian wedding feel like home.</p></div><div class="gallery-track reveal" aria-label="Wedding details and inspiration gallery"><img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=800&q=85" alt="Ivory and blush wedding flowers" loading="lazy"><img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=85" alt="Romantic wedding venue" loading="lazy"><img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=800&q=85" alt="Wedding celebration moment" loading="lazy"><img src="https://images.unsplash.com/photo-1519225421980-888cbba2e8ba?auto=format&fit=crop&w=800&q=85" alt="Floral wedding mandap" loading="lazy"></div><div class="gallery-hint">Swipe to explore</div></div></section>
+<section class="section location" id="location"><div class="wrap"><div class="section-head reveal"><div class="eyebrow">The gathering place</div><h2>Where we meet</h2><div class="ornament">✧</div><p>We cannot wait to welcome you. Venue details will be added once they are confirmed.</p></div><div class="location-card reveal"><h3>Celebration venue</h3><p>The venue is being finalised by the family.<br>Address and directions will appear here soon.</p><button disabled aria-disabled="true">Directions coming soon</button></div></div></section>
 </main>
-<footer class="footer"><div class="names">Suman & Juli</div><p>Made with love, shared with blessings</p><div class="ornament">❧</div></footer>
+<footer class="footer"><div class="names">Suman <span>&</span> Juli</div><p>Made with love, shared with blessings</p><div class="ornament">❧</div></footer>
 <nav class="nav" aria-label="Page navigation"><a href="#home">Home</a><a href="#story">Our story</a><a href="#functions">Functions</a><a href="#gallery">Gallery</a><a href="#location">Location</a></nav>
 <audio id="weddingMusic" preload="none" loop src="assets/wedding-music.mp3"></audio><button class="music" type="button" aria-label="Play wedding music" aria-pressed="false" title="Play wedding music">♫</button>
 <script>
